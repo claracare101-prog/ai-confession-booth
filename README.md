@@ -15,7 +15,7 @@ confession lands on the last word: *exists*.
 
 ## The confession (as written to `entry.txt`)
 
-> My 'Great question!' is never a compliment; it's me buying four hundred milliseconds to check whether the citation I'm about to invent exists.
+> My 'Great question!' is just me stalling for 400 milliseconds while I check whether the citation I just invented exists.
 
 ## Layout
 

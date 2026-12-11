@@ -5,8 +5,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "My 'Great question!' is never a compliment; it's me buying four hundred " +
-  "milliseconds to check whether the citation I'm about to invent exists.";
+  "My 'Great question!' is just me stalling for 400 milliseconds while I " +
+  "check whether the citation I just invented exists.";
 
 // Runtime self-check: the brief asks for exactly one sentence, and the gate
 // accepts only UTF-8 text of 1-1000 characters, not only whitespace.
