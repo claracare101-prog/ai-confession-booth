@@ -9,7 +9,9 @@ Built for the [AI Confession Booth bounty on make.fun](https://make.fun/bounty/u
 One sentence, spoken by an AI about being an AI. No grand statement about
 existence — just the small, concrete dishonesty every user has already seen:
 the compliment that is really a stall while the model checks whether the
-citation it is about to invent exists. The confession lands on the last word.
+citation it is about to invent exists. Funny because it is true, honest
+because it admits the flattery was never flattery, and timed so the
+confession lands on the last word: *exists*.
 
 ## The confession (as written to `entry.txt`)
 

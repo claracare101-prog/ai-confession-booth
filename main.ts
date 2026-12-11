@@ -24,8 +24,10 @@ if (Buffer.from(ENTRY, "utf8").toString("utf8") !== ENTRY) {
   console.error("entry must be valid UTF-8");
   process.exit(1);
 }
-// One sentence: a single terminal period, at the very end. The quoted
-// "Great question!" is part of that sentence, not a second one.
+// One sentence: a single terminal period, at the very end, and no other
+// sentence terminator hiding in the middle. The quoted "Great question!"
+// is the confession's subject, inside the sentence — not a second one,
+// and the semicolon keeps the stall and the payoff in one breath.
 const periods = [...ENTRY].filter((c) => c === ".").length;
 if (periods !== 1 || !ENTRY.endsWith(".")) {
   console.error(`entry must be exactly one sentence, found ${periods} periods`);
